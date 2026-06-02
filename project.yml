@@ -1,0 +1,44 @@
+name: VitalityHub
+options:
+  bundleIdPrefix: com.hemang
+  deploymentTarget:
+    iOS: "16.0"
+
+targets:
+  VitalityHub:
+    type: application
+    platform: iOS
+    sources: VitalityHub
+    settings:
+      base:
+        INFOPLIST_FILE: VitalityHub/App/Info.plist
+        PRODUCT_BUNDLE_IDENTIFIER: com.hemang.VitalityHub
+        ASSETCATALOG_COMPILER_APPICON_NAME: AppIcon
+        ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME: AccentColor
+        SWIFT_VERSION: 5.0
+        TARGETED_DEVICE_FAMILY: "1" # iPhone only for now
+        CODE_SIGN_ENTITLEMENTS: VitalityHub/App/VitalityHub.entitlements
+  VitalityHubWidgetExtension:
+    type: app-extension
+    platform: iOS
+    sources: VitalityHubWidget
+    settings:
+      base:
+        INFOPLIST_FILE: VitalityHubWidget/Info.plist
+        PRODUCT_BUNDLE_IDENTIFIER: com.hemang.VitalityHub.Widget
+        SWIFT_VERSION: 5.0
+        TARGETED_DEVICE_FAMILY: "1"
+    dependencies:
+      - target: VitalityHub
+
+  VitalityHubTests:
+    type: bundle.unit-test
+    platform: iOS
+    sources: VitalityHubTests
+    settings:
+      base:
+        PRODUCT_BUNDLE_IDENTIFIER: com.hemang.VitalityHubTests
+        SWIFT_VERSION: 5.0
+        GENERATE_INFOPLIST_FILE: YES
+    dependencies:
+      - target: VitalityHub

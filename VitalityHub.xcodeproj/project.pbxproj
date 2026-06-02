@@ -1,0 +1,715 @@
+// !$*UTF8*$!
+{
+	archiveVersion = 1;
+	classes = {
+	};
+	objectVersion = 77;
+	objects = {
+
+/* Begin PBXBuildFile section */
+		0B85A1951B45AB7DC943AD1A /* WaterEntryViewController.swift in Sources */ = {isa = PBXBuildFile; fileRef = 4DC4DF777C2F77F16A967583 /* WaterEntryViewController.swift */; };
+		1D4639B9B858374231800B03 /* Assets.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = 7DA41D27D0E57A532FF3EE2B /* Assets.xcassets */; };
+		1D8FB531B3B83E07C6052948 /* HealthKitManager.swift in Sources */ = {isa = PBXBuildFile; fileRef = BAD7A8C5C7330BDAAF276B02 /* HealthKitManager.swift */; };
+		1FE5F1D2B8EF4D096CF4936C /* CircularProgressView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 2AEE20BB7637190F05AB4286 /* CircularProgressView.swift */; };
+		22BC174E0476C8E174AC9208 /* ProfileViewController.swift in Sources */ = {isa = PBXBuildFile; fileRef = 3959725E94C486F86D7B742B /* ProfileViewController.swift */; };
+		2CE8FC2623DBE4F957B4558F /* MedicineRemindersCardView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 5C50DBD742C7CB4621F21AD8 /* MedicineRemindersCardView.swift */; };
+		435111B19F4E846B3EB5AF2C /* NotificationManager.swift in Sources */ = {isa = PBXBuildFile; fileRef = 165BB84A353B063659708C01 /* NotificationManager.swift */; };
+		547FE539C0325918C4191051 /* DailyProgressCardView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 6F71410B9A82DD1C0DD2AF06 /* DailyProgressCardView.swift */; };
+		5BA489A169FB239F5B03CCE6 /* AddHabitViewController.swift in Sources */ = {isa = PBXBuildFile; fileRef = 33D428E52517ACC0700BF00C /* AddHabitViewController.swift */; };
+		636F81054CEB0449DD90F92A /* AppDelegate.swift in Sources */ = {isa = PBXBuildFile; fileRef = 86ACD6B0ED747B99C5A31EDF /* AppDelegate.swift */; };
+		6DA03F0F6644CB16C6A61D13 /* MainTabBarController.swift in Sources */ = {isa = PBXBuildFile; fileRef = 6AEAB69CC5C8760C433A14D1 /* MainTabBarController.swift */; };
+		79E190062C98BADF995C8382 /* SleepQualityCardView.swift in Sources */ = {isa = PBXBuildFile; fileRef = AE8C7F8ECEFCAA4E6D701A43 /* SleepQualityCardView.swift */; };
+		8E83B1AB34D8B159F6B0A91C /* ScheduleViewController.swift in Sources */ = {isa = PBXBuildFile; fileRef = 008BF60F93E295720A8FEADA /* ScheduleViewController.swift */; };
+		97D2266A3C6BB31B485320E3 /* DashboardViewController.swift in Sources */ = {isa = PBXBuildFile; fileRef = 0EEE72F8E571F762D192BC36 /* DashboardViewController.swift */; };
+		A0B1C0C82493EDC87374CC80 /* LiquidWaveView.swift in Sources */ = {isa = PBXBuildFile; fileRef = ABBE62371E6507166F73D860 /* LiquidWaveView.swift */; };
+		AAE6AE43B069E264AD5184C7 /* CoreDataManagerTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = 5716E5C922105B054FB5190B /* CoreDataManagerTests.swift */; };
+		AE59C9D5B3728B88E0F98B1B /* WeightProgressCardView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 8C3B0E357501B61507AD8E64 /* WeightProgressCardView.swift */; };
+		AEAC90E2B32185861DD61D30 /* AnimatedMetricCardCell.swift in Sources */ = {isa = PBXBuildFile; fileRef = 71FDF70FC5E8B198319D6817 /* AnimatedMetricCardCell.swift */; };
+		B22946522CEC9B90A264CC6D /* DailyHabitsCardView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 8C2DA9174444A73A004FFF22 /* DailyHabitsCardView.swift */; };
+		BEC5F49D135007404ED0D7C9 /* WaterIntakeCardView.swift in Sources */ = {isa = PBXBuildFile; fileRef = EA095A4634E18A27156B2A24 /* WaterIntakeCardView.swift */; };
+		CA114DA3D681B15FFE8E1230 /* SleepEntryViewController.swift in Sources */ = {isa = PBXBuildFile; fileRef = B41D06666543BDE082086FD4 /* SleepEntryViewController.swift */; };
+		CC083DE492672F2DD8DB9113 /* MoodCardView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 7A57EC8656E41D4A6A1CE45F /* MoodCardView.swift */; };
+		DE7B880D299DD05A5497CE39 /* UIComponents.swift in Sources */ = {isa = PBXBuildFile; fileRef = DDABF711DE64BA0D91DBCA4B /* UIComponents.swift */; };
+		E1685B6F09ACEB4753D23531 /* SceneDelegate.swift in Sources */ = {isa = PBXBuildFile; fileRef = 021A7B493A47D7BC46FD375A /* SceneDelegate.swift */; };
+		E34507580FACE8E27340AF8B /* ConfettiEmitterView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 946BBEF4AE147AC64311141E /* ConfettiEmitterView.swift */; };
+		E7E09F665A149E37FCB1A2B4 /* NotificationsViewController.swift in Sources */ = {isa = PBXBuildFile; fileRef = C5A86FFAF4776D5888FDD541 /* NotificationsViewController.swift */; };
+		EB4C5C95D4E2C01C3AD4E266 /* ScheduleCardCell.swift in Sources */ = {isa = PBXBuildFile; fileRef = 66B15A9D329EEF11C6233214 /* ScheduleCardCell.swift */; };
+		EF9239D3632D8E6AFE71DD35 /* CoreDataManager.swift in Sources */ = {isa = PBXBuildFile; fileRef = 28393FBAF1127FBA3631D9CD /* CoreDataManager.swift */; };
+		F501AA294FAE5C65DE6FE013 /* AddEventViewController.swift in Sources */ = {isa = PBXBuildFile; fileRef = 56869B4206141E583AFB2BA7 /* AddEventViewController.swift */; };
+		FD7ECDE103A79F589275E168 /* VitalityHubWidget.swift in Sources */ = {isa = PBXBuildFile; fileRef = ED0F74CD2EA5108104F5B949 /* VitalityHubWidget.swift */; };
+/* End PBXBuildFile section */
+
+/* Begin PBXContainerItemProxy section */
+		63EA42A868CC1A6C1D9EC99C /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = 2AE0B8283A191FF0BFB2925A /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = 98CC02DEA5B95D51A0A96FE9;
+			remoteInfo = VitalityHub;
+		};
+		F389DFBA52F173293B878B6F /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = 2AE0B8283A191FF0BFB2925A /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = 98CC02DEA5B95D51A0A96FE9;
+			remoteInfo = VitalityHub;
+		};
+/* End PBXContainerItemProxy section */
+
+/* Begin PBXFileReference section */
+		008BF60F93E295720A8FEADA /* ScheduleViewController.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ScheduleViewController.swift; sourceTree = "<group>"; };
+		021A7B493A47D7BC46FD375A /* SceneDelegate.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SceneDelegate.swift; sourceTree = "<group>"; };
+		02D8AA3834DD122D8DC0653D /* VitalityHubTests.xctest */ = {isa = PBXFileReference; explicitFileType = wrapper.cfbundle; includeInIndex = 0; path = VitalityHubTests.xctest; sourceTree = BUILT_PRODUCTS_DIR; };
+		0EEE72F8E571F762D192BC36 /* DashboardViewController.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = DashboardViewController.swift; sourceTree = "<group>"; };
+		165BB84A353B063659708C01 /* NotificationManager.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = NotificationManager.swift; sourceTree = "<group>"; };
+		1C8889CDEB6F1E4CB44D5E1C /* VitalityHub.entitlements */ = {isa = PBXFileReference; lastKnownFileType = text.plist.entitlements; path = VitalityHub.entitlements; sourceTree = "<group>"; };
+		28393FBAF1127FBA3631D9CD /* CoreDataManager.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = CoreDataManager.swift; sourceTree = "<group>"; };
+		2AEE20BB7637190F05AB4286 /* CircularProgressView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = CircularProgressView.swift; sourceTree = "<group>"; };
+		33D428E52517ACC0700BF00C /* AddHabitViewController.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AddHabitViewController.swift; sourceTree = "<group>"; };
+		36D995AABFBF1D63740FAB2C /* Info.plist */ = {isa = PBXFileReference; lastKnownFileType = text.plist; path = Info.plist; sourceTree = "<group>"; };
+		3959725E94C486F86D7B742B /* ProfileViewController.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ProfileViewController.swift; sourceTree = "<group>"; };
+		46E664C5C38628F59E06413B /* VitalityHub.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = VitalityHub.app; sourceTree = BUILT_PRODUCTS_DIR; };
+		4DC4DF777C2F77F16A967583 /* WaterEntryViewController.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = WaterEntryViewController.swift; sourceTree = "<group>"; };
+		56869B4206141E583AFB2BA7 /* AddEventViewController.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AddEventViewController.swift; sourceTree = "<group>"; };
+		5716E5C922105B054FB5190B /* CoreDataManagerTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = CoreDataManagerTests.swift; sourceTree = "<group>"; };
+		5C50DBD742C7CB4621F21AD8 /* MedicineRemindersCardView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = MedicineRemindersCardView.swift; sourceTree = "<group>"; };
+		66B15A9D329EEF11C6233214 /* ScheduleCardCell.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ScheduleCardCell.swift; sourceTree = "<group>"; };
+		6AEAB69CC5C8760C433A14D1 /* MainTabBarController.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = MainTabBarController.swift; sourceTree = "<group>"; };
+		6F71410B9A82DD1C0DD2AF06 /* DailyProgressCardView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = DailyProgressCardView.swift; sourceTree = "<group>"; };
+		71FDF70FC5E8B198319D6817 /* AnimatedMetricCardCell.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AnimatedMetricCardCell.swift; sourceTree = "<group>"; };
+		7A57EC8656E41D4A6A1CE45F /* MoodCardView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = MoodCardView.swift; sourceTree = "<group>"; };
+		7DA41D27D0E57A532FF3EE2B /* Assets.xcassets */ = {isa = PBXFileReference; lastKnownFileType = folder.assetcatalog; path = Assets.xcassets; sourceTree = "<group>"; };
+		839241DAF08BFCD229CD8C52 /* Info.plist */ = {isa = PBXFileReference; lastKnownFileType = text.plist; path = Info.plist; sourceTree = "<group>"; };
+		86ACD6B0ED747B99C5A31EDF /* AppDelegate.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AppDelegate.swift; sourceTree = "<group>"; };
+		8C2DA9174444A73A004FFF22 /* DailyHabitsCardView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = DailyHabitsCardView.swift; sourceTree = "<group>"; };
+		8C3B0E357501B61507AD8E64 /* WeightProgressCardView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = WeightProgressCardView.swift; sourceTree = "<group>"; };
+		946BBEF4AE147AC64311141E /* ConfettiEmitterView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ConfettiEmitterView.swift; sourceTree = "<group>"; };
+		ABBE62371E6507166F73D860 /* LiquidWaveView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = LiquidWaveView.swift; sourceTree = "<group>"; };
+		AE8C7F8ECEFCAA4E6D701A43 /* SleepQualityCardView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SleepQualityCardView.swift; sourceTree = "<group>"; };
+		B41D06666543BDE082086FD4 /* SleepEntryViewController.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SleepEntryViewController.swift; sourceTree = "<group>"; };
+		BAD7A8C5C7330BDAAF276B02 /* HealthKitManager.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = HealthKitManager.swift; sourceTree = "<group>"; };
+		C5A86FFAF4776D5888FDD541 /* NotificationsViewController.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = NotificationsViewController.swift; sourceTree = "<group>"; };
+		D6BD5DF51F0CAD1911269CEA /* VitalityHubWidgetExtension.appex */ = {isa = PBXFileReference; explicitFileType = "wrapper.app-extension"; includeInIndex = 0; path = VitalityHubWidgetExtension.appex; sourceTree = BUILT_PRODUCTS_DIR; };
+		DDABF711DE64BA0D91DBCA4B /* UIComponents.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = UIComponents.swift; sourceTree = "<group>"; };
+		EA095A4634E18A27156B2A24 /* WaterIntakeCardView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = WaterIntakeCardView.swift; sourceTree = "<group>"; };
+		ED0F74CD2EA5108104F5B949 /* VitalityHubWidget.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = VitalityHubWidget.swift; sourceTree = "<group>"; };
+/* End PBXFileReference section */
+
+/* Begin PBXGroup section */
+		0039EC05C6B13BE77B3E1776 /* Water */ = {
+			isa = PBXGroup;
+			children = (
+				4DC4DF777C2F77F16A967583 /* WaterEntryViewController.swift */,
+			);
+			path = Water;
+			sourceTree = "<group>";
+		};
+		023707A9A9E43178B09B52D5 /* Resources */ = {
+			isa = PBXGroup;
+			children = (
+				7DA41D27D0E57A532FF3EE2B /* Assets.xcassets */,
+			);
+			path = Resources;
+			sourceTree = "<group>";
+		};
+		37343C6ADCBCC0761C7DC815 /* Views */ = {
+			isa = PBXGroup;
+			children = (
+				71FDF70FC5E8B198319D6817 /* AnimatedMetricCardCell.swift */,
+				2AEE20BB7637190F05AB4286 /* CircularProgressView.swift */,
+				946BBEF4AE147AC64311141E /* ConfettiEmitterView.swift */,
+				8C2DA9174444A73A004FFF22 /* DailyHabitsCardView.swift */,
+				6F71410B9A82DD1C0DD2AF06 /* DailyProgressCardView.swift */,
+				ABBE62371E6507166F73D860 /* LiquidWaveView.swift */,
+				5C50DBD742C7CB4621F21AD8 /* MedicineRemindersCardView.swift */,
+				7A57EC8656E41D4A6A1CE45F /* MoodCardView.swift */,
+				AE8C7F8ECEFCAA4E6D701A43 /* SleepQualityCardView.swift */,
+				DDABF711DE64BA0D91DBCA4B /* UIComponents.swift */,
+				EA095A4634E18A27156B2A24 /* WaterIntakeCardView.swift */,
+				8C3B0E357501B61507AD8E64 /* WeightProgressCardView.swift */,
+			);
+			path = Views;
+			sourceTree = "<group>";
+		};
+		3F4372C69F84B3A32E07069E /* Services */ = {
+			isa = PBXGroup;
+			children = (
+				BAD7A8C5C7330BDAAF276B02 /* HealthKitManager.swift */,
+			);
+			path = Services;
+			sourceTree = "<group>";
+		};
+		66100EDA760E8B25705C4887 /* App */ = {
+			isa = PBXGroup;
+			children = (
+				86ACD6B0ED747B99C5A31EDF /* AppDelegate.swift */,
+				839241DAF08BFCD229CD8C52 /* Info.plist */,
+				6AEAB69CC5C8760C433A14D1 /* MainTabBarController.swift */,
+				021A7B493A47D7BC46FD375A /* SceneDelegate.swift */,
+				1C8889CDEB6F1E4CB44D5E1C /* VitalityHub.entitlements */,
+			);
+			path = App;
+			sourceTree = "<group>";
+		};
+		7767A4EE7DF2840136C047CB /* Schedule */ = {
+			isa = PBXGroup;
+			children = (
+				56869B4206141E583AFB2BA7 /* AddEventViewController.swift */,
+				165BB84A353B063659708C01 /* NotificationManager.swift */,
+				66B15A9D329EEF11C6233214 /* ScheduleCardCell.swift */,
+				008BF60F93E295720A8FEADA /* ScheduleViewController.swift */,
+			);
+			path = Schedule;
+			sourceTree = "<group>";
+		};
+		78C9365A0FA8BA0E5617BF1C /* Dashboard */ = {
+			isa = PBXGroup;
+			children = (
+				0EEE72F8E571F762D192BC36 /* DashboardViewController.swift */,
+				37343C6ADCBCC0761C7DC815 /* Views */,
+			);
+			path = Dashboard;
+			sourceTree = "<group>";
+		};
+		7E0FE74C5E23175CDF95F9D7 /* VitalityHubWidget */ = {
+			isa = PBXGroup;
+			children = (
+				36D995AABFBF1D63740FAB2C /* Info.plist */,
+				ED0F74CD2EA5108104F5B949 /* VitalityHubWidget.swift */,
+			);
+			path = VitalityHubWidget;
+			sourceTree = "<group>";
+		};
+		8C8AE6313B929EEA831A50D9 /* Features */ = {
+			isa = PBXGroup;
+			children = (
+				78C9365A0FA8BA0E5617BF1C /* Dashboard */,
+				9545FB8EDA95B9C97BF66DEA /* Habits */,
+				E51E02D0F005F8E8946F4B13 /* Notifications */,
+				DCC871EC26C2B683554A4DB2 /* Profile */,
+				7767A4EE7DF2840136C047CB /* Schedule */,
+				A4579FD69564C2FB873150AF /* Sleep */,
+				0039EC05C6B13BE77B3E1776 /* Water */,
+			);
+			path = Features;
+			sourceTree = "<group>";
+		};
+		95314AB608873A043C856D40 = {
+			isa = PBXGroup;
+			children = (
+				D1AD19B42B7A66FD6A40F228 /* VitalityHub */,
+				E188B6B2816EE4FBF2D95A22 /* VitalityHubTests */,
+				7E0FE74C5E23175CDF95F9D7 /* VitalityHubWidget */,
+				B55A9B089ABF6A0979EA930C /* Products */,
+			);
+			sourceTree = "<group>";
+		};
+		9545FB8EDA95B9C97BF66DEA /* Habits */ = {
+			isa = PBXGroup;
+			children = (
+				33D428E52517ACC0700BF00C /* AddHabitViewController.swift */,
+			);
+			path = Habits;
+			sourceTree = "<group>";
+		};
+		A4579FD69564C2FB873150AF /* Sleep */ = {
+			isa = PBXGroup;
+			children = (
+				B41D06666543BDE082086FD4 /* SleepEntryViewController.swift */,
+			);
+			path = Sleep;
+			sourceTree = "<group>";
+		};
+		B55A9B089ABF6A0979EA930C /* Products */ = {
+			isa = PBXGroup;
+			children = (
+				46E664C5C38628F59E06413B /* VitalityHub.app */,
+				02D8AA3834DD122D8DC0653D /* VitalityHubTests.xctest */,
+				D6BD5DF51F0CAD1911269CEA /* VitalityHubWidgetExtension.appex */,
+			);
+			name = Products;
+			sourceTree = "<group>";
+		};
+		D1AD19B42B7A66FD6A40F228 /* VitalityHub */ = {
+			isa = PBXGroup;
+			children = (
+				66100EDA760E8B25705C4887 /* App */,
+				F7C961404C8F08443012CD1E /* CoreData */,
+				8C8AE6313B929EEA831A50D9 /* Features */,
+				023707A9A9E43178B09B52D5 /* Resources */,
+				3F4372C69F84B3A32E07069E /* Services */,
+			);
+			path = VitalityHub;
+			sourceTree = "<group>";
+		};
+		DCC871EC26C2B683554A4DB2 /* Profile */ = {
+			isa = PBXGroup;
+			children = (
+				3959725E94C486F86D7B742B /* ProfileViewController.swift */,
+			);
+			path = Profile;
+			sourceTree = "<group>";
+		};
+		E188B6B2816EE4FBF2D95A22 /* VitalityHubTests */ = {
+			isa = PBXGroup;
+			children = (
+				5716E5C922105B054FB5190B /* CoreDataManagerTests.swift */,
+			);
+			path = VitalityHubTests;
+			sourceTree = "<group>";
+		};
+		E51E02D0F005F8E8946F4B13 /* Notifications */ = {
+			isa = PBXGroup;
+			children = (
+				C5A86FFAF4776D5888FDD541 /* NotificationsViewController.swift */,
+			);
+			path = Notifications;
+			sourceTree = "<group>";
+		};
+		F7C961404C8F08443012CD1E /* CoreData */ = {
+			isa = PBXGroup;
+			children = (
+				28393FBAF1127FBA3631D9CD /* CoreDataManager.swift */,
+			);
+			path = CoreData;
+			sourceTree = "<group>";
+		};
+/* End PBXGroup section */
+
+/* Begin PBXNativeTarget section */
+		12A05F8DB172E444C0741909 /* VitalityHubWidgetExtension */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = C458B64B6290E49CEB4E4D07 /* Build configuration list for PBXNativeTarget "VitalityHubWidgetExtension" */;
+			buildPhases = (
+				150C4E7ECABC760AAEC8262E /* Sources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+				25337125705155FF61D795A3 /* PBXTargetDependency */,
+			);
+			name = VitalityHubWidgetExtension;
+			packageProductDependencies = (
+			);
+			productName = VitalityHubWidgetExtension;
+			productReference = D6BD5DF51F0CAD1911269CEA /* VitalityHubWidgetExtension.appex */;
+			productType = "com.apple.product-type.app-extension";
+		};
+		98CC02DEA5B95D51A0A96FE9 /* VitalityHub */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 6341613C6CF4F06C5F67053B /* Build configuration list for PBXNativeTarget "VitalityHub" */;
+			buildPhases = (
+				77F2A4AB8290D7B44CDF8156 /* Sources */,
+				15B50A3CF7D5E2A2B1ED13D8 /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			name = VitalityHub;
+			packageProductDependencies = (
+			);
+			productName = VitalityHub;
+			productReference = 46E664C5C38628F59E06413B /* VitalityHub.app */;
+			productType = "com.apple.product-type.application";
+		};
+		FDBE9C5A2395AF92DC1952AB /* VitalityHubTests */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = D3A44D2327B7E74D8A3FD4F9 /* Build configuration list for PBXNativeTarget "VitalityHubTests" */;
+			buildPhases = (
+				0EAFD8079D205BF5A8E6C4FD /* Sources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+				A15FF63439E747169E964963 /* PBXTargetDependency */,
+			);
+			name = VitalityHubTests;
+			packageProductDependencies = (
+			);
+			productName = VitalityHubTests;
+			productReference = 02D8AA3834DD122D8DC0653D /* VitalityHubTests.xctest */;
+			productType = "com.apple.product-type.bundle.unit-test";
+		};
+/* End PBXNativeTarget section */
+
+/* Begin PBXProject section */
+		2AE0B8283A191FF0BFB2925A /* Project object */ = {
+			isa = PBXProject;
+			attributes = {
+				BuildIndependentTargetsInParallel = YES;
+				LastUpgradeCheck = 1430;
+			};
+			buildConfigurationList = 84027F75B509A1D0C2B7F360 /* Build configuration list for PBXProject "VitalityHub" */;
+			developmentRegion = en;
+			hasScannedForEncodings = 0;
+			knownRegions = (
+				Base,
+				en,
+			);
+			mainGroup = 95314AB608873A043C856D40;
+			minimizedProjectReferenceProxies = 1;
+			preferredProjectObjectVersion = 77;
+			productRefGroup = B55A9B089ABF6A0979EA930C /* Products */;
+			projectDirPath = "";
+			projectRoot = "";
+			targets = (
+				98CC02DEA5B95D51A0A96FE9 /* VitalityHub */,
+				FDBE9C5A2395AF92DC1952AB /* VitalityHubTests */,
+				12A05F8DB172E444C0741909 /* VitalityHubWidgetExtension */,
+			);
+		};
+/* End PBXProject section */
+
+/* Begin PBXResourcesBuildPhase section */
+		15B50A3CF7D5E2A2B1ED13D8 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				1D4639B9B858374231800B03 /* Assets.xcassets in Resources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXResourcesBuildPhase section */
+
+/* Begin PBXSourcesBuildPhase section */
+		0EAFD8079D205BF5A8E6C4FD /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				AAE6AE43B069E264AD5184C7 /* CoreDataManagerTests.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		150C4E7ECABC760AAEC8262E /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				FD7ECDE103A79F589275E168 /* VitalityHubWidget.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		77F2A4AB8290D7B44CDF8156 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				F501AA294FAE5C65DE6FE013 /* AddEventViewController.swift in Sources */,
+				5BA489A169FB239F5B03CCE6 /* AddHabitViewController.swift in Sources */,
+				AEAC90E2B32185861DD61D30 /* AnimatedMetricCardCell.swift in Sources */,
+				636F81054CEB0449DD90F92A /* AppDelegate.swift in Sources */,
+				1FE5F1D2B8EF4D096CF4936C /* CircularProgressView.swift in Sources */,
+				E34507580FACE8E27340AF8B /* ConfettiEmitterView.swift in Sources */,
+				EF9239D3632D8E6AFE71DD35 /* CoreDataManager.swift in Sources */,
+				B22946522CEC9B90A264CC6D /* DailyHabitsCardView.swift in Sources */,
+				547FE539C0325918C4191051 /* DailyProgressCardView.swift in Sources */,
+				97D2266A3C6BB31B485320E3 /* DashboardViewController.swift in Sources */,
+				1D8FB531B3B83E07C6052948 /* HealthKitManager.swift in Sources */,
+				A0B1C0C82493EDC87374CC80 /* LiquidWaveView.swift in Sources */,
+				6DA03F0F6644CB16C6A61D13 /* MainTabBarController.swift in Sources */,
+				2CE8FC2623DBE4F957B4558F /* MedicineRemindersCardView.swift in Sources */,
+				CC083DE492672F2DD8DB9113 /* MoodCardView.swift in Sources */,
+				435111B19F4E846B3EB5AF2C /* NotificationManager.swift in Sources */,
+				E7E09F665A149E37FCB1A2B4 /* NotificationsViewController.swift in Sources */,
+				22BC174E0476C8E174AC9208 /* ProfileViewController.swift in Sources */,
+				E1685B6F09ACEB4753D23531 /* SceneDelegate.swift in Sources */,
+				EB4C5C95D4E2C01C3AD4E266 /* ScheduleCardCell.swift in Sources */,
+				8E83B1AB34D8B159F6B0A91C /* ScheduleViewController.swift in Sources */,
+				CA114DA3D681B15FFE8E1230 /* SleepEntryViewController.swift in Sources */,
+				79E190062C98BADF995C8382 /* SleepQualityCardView.swift in Sources */,
+				DE7B880D299DD05A5497CE39 /* UIComponents.swift in Sources */,
+				0B85A1951B45AB7DC943AD1A /* WaterEntryViewController.swift in Sources */,
+				BEC5F49D135007404ED0D7C9 /* WaterIntakeCardView.swift in Sources */,
+				AE59C9D5B3728B88E0F98B1B /* WeightProgressCardView.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXSourcesBuildPhase section */
+
+/* Begin PBXTargetDependency section */
+		25337125705155FF61D795A3 /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			target = 98CC02DEA5B95D51A0A96FE9 /* VitalityHub */;
+			targetProxy = 63EA42A868CC1A6C1D9EC99C /* PBXContainerItemProxy */;
+		};
+		A15FF63439E747169E964963 /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			target = 98CC02DEA5B95D51A0A96FE9 /* VitalityHub */;
+			targetProxy = F389DFBA52F173293B878B6F /* PBXContainerItemProxy */;
+		};
+/* End PBXTargetDependency section */
+
+/* Begin XCBuildConfiguration section */
+		10B124B8C7FDFD7942B0FCCF /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				DEVELOPMENT_TEAM = 2Z2SRXP4S5;
+				INFOPLIST_FILE = VitalityHubWidget/Info.plist;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+					"@executable_path/../../Frameworks",
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = com.hemang.VitalityHub.Widget;
+				SDKROOT = iphoneos;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = 1;
+			};
+			name = Release;
+		};
+		118D27375D7980C83D738A74 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++14";
+				CLANG_CXX_LIBRARY = "libc++";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = "dwarf-with-dsym";
+				ENABLE_NS_ASSERTIONS = NO;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu11;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 16.0;
+				MTL_ENABLE_DEBUG_INFO = NO;
+				MTL_FAST_MATH = YES;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SDKROOT = iphoneos;
+				SWIFT_COMPILATION_MODE = wholemodule;
+				SWIFT_OPTIMIZATION_LEVEL = "-O";
+				SWIFT_VERSION = 5.0;
+			};
+			name = Release;
+		};
+		183995F2518632D39C04D325 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++14";
+				CLANG_CXX_LIBRARY = "libc++";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = dwarf;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_TESTABILITY = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu11;
+				GCC_DYNAMIC_NO_PIC = NO;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_OPTIMIZATION_LEVEL = 0;
+				GCC_PREPROCESSOR_DEFINITIONS = (
+					"$(inherited)",
+					"DEBUG=1",
+				);
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 16.0;
+				MTL_ENABLE_DEBUG_INFO = INCLUDE_SOURCE;
+				MTL_FAST_MATH = YES;
+				ONLY_ACTIVE_ARCH = YES;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SDKROOT = iphoneos;
+				SWIFT_ACTIVE_COMPILATION_CONDITIONS = DEBUG;
+				SWIFT_OPTIMIZATION_LEVEL = "-Onone";
+				SWIFT_VERSION = 5.0;
+			};
+			name = Debug;
+		};
+		2785A2A34DD76CB741559194 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				CODE_SIGN_ENTITLEMENTS = VitalityHub/App/VitalityHub.entitlements;
+				CODE_SIGN_IDENTITY = "iPhone Developer";
+				DEVELOPMENT_TEAM = 2Z2SRXP4S5;
+				INFOPLIST_FILE = VitalityHub/App/Info.plist;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = com.hemang.VitalityHub;
+				SDKROOT = iphoneos;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = 1;
+			};
+			name = Debug;
+		};
+		2A844C4AFEFE69315A07345B /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				BUNDLE_LOADER = "$(TEST_HOST)";
+				DEVELOPMENT_TEAM = 2Z2SRXP4S5;
+				GENERATE_INFOPLIST_FILE = YES;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+					"@loader_path/Frameworks",
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = com.hemang.VitalityHubTests;
+				SDKROOT = iphoneos;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				TEST_HOST = "$(BUILT_PRODUCTS_DIR)/VitalityHub.app/VitalityHub";
+			};
+			name = Debug;
+		};
+		4D5BD2F705EB2289120CCDD2 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				DEVELOPMENT_TEAM = 2Z2SRXP4S5;
+				INFOPLIST_FILE = VitalityHubWidget/Info.plist;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+					"@executable_path/../../Frameworks",
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = com.hemang.VitalityHub.Widget;
+				SDKROOT = iphoneos;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = 1;
+			};
+			name = Debug;
+		};
+		7FAC5E3EA6129BC39D0C0401 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				CODE_SIGN_ENTITLEMENTS = VitalityHub/App/VitalityHub.entitlements;
+				CODE_SIGN_IDENTITY = "iPhone Developer";
+				DEVELOPMENT_TEAM = 2Z2SRXP4S5;
+				INFOPLIST_FILE = VitalityHub/App/Info.plist;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = com.hemang.VitalityHub;
+				SDKROOT = iphoneos;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = 1;
+			};
+			name = Release;
+		};
+		FAC0B80A21AB4064141CAAE1 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				BUNDLE_LOADER = "$(TEST_HOST)";
+				DEVELOPMENT_TEAM = 2Z2SRXP4S5;
+				GENERATE_INFOPLIST_FILE = YES;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+					"@loader_path/Frameworks",
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = com.hemang.VitalityHubTests;
+				SDKROOT = iphoneos;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				TEST_HOST = "$(BUILT_PRODUCTS_DIR)/VitalityHub.app/VitalityHub";
+			};
+			name = Release;
+		};
+/* End XCBuildConfiguration section */
+
+/* Begin XCConfigurationList section */
+		6341613C6CF4F06C5F67053B /* Build configuration list for PBXNativeTarget "VitalityHub" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				2785A2A34DD76CB741559194 /* Debug */,
+				7FAC5E3EA6129BC39D0C0401 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Debug;
+		};
+		84027F75B509A1D0C2B7F360 /* Build configuration list for PBXProject "VitalityHub" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				183995F2518632D39C04D325 /* Debug */,
+				118D27375D7980C83D738A74 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Debug;
+		};
+		C458B64B6290E49CEB4E4D07 /* Build configuration list for PBXNativeTarget "VitalityHubWidgetExtension" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				4D5BD2F705EB2289120CCDD2 /* Debug */,
+				10B124B8C7FDFD7942B0FCCF /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Debug;
+		};
+		D3A44D2327B7E74D8A3FD4F9 /* Build configuration list for PBXNativeTarget "VitalityHubTests" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				2A844C4AFEFE69315A07345B /* Debug */,
+				FAC0B80A21AB4064141CAAE1 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Debug;
+		};
+/* End XCConfigurationList section */
+	};
+	rootObject = 2AE0B8283A191FF0BFB2925A /* Project object */;
+}
