@@ -153,7 +153,7 @@ class DashboardViewController: UIViewController {
             self?.confettiView.shootFireworks()
         }
         
-        resetTodayData() // Clear seeded data so user sees 0%
+
         
         habitsCard.onAddHabit = { [weak self] in
             let addVC = AddHabitViewController()
@@ -282,42 +282,7 @@ class DashboardViewController: UIViewController {
         present(addVC, animated: true)
     }
     
-    @objc    
-    private func resetTodayData() {
-        let context = CoreDataManager.shared.viewContext
-        let today = Calendar.current.startOfDay(for: Date())
-        
-        let reqW: NSFetchRequest<WaterLog> = NSFetchRequest(entityName: "WaterLog")
-        reqW.predicate = NSPredicate(format: "date >= %@", today as NSDate)
-        if let water = try? context.fetch(reqW) {
-            water.forEach { context.delete($0) }
-        }
-        
-        let reqS: NSFetchRequest<SleepLog> = NSFetchRequest(entityName: "SleepLog")
-        reqS.predicate = NSPredicate(format: "date >= %@", today as NSDate)
-        if let sleep = try? context.fetch(reqS) {
-            sleep.forEach { context.delete($0) }
-        }
-        
-        let reqM: NSFetchRequest<MoodLog> = NSFetchRequest(entityName: "MoodLog")
-        reqM.predicate = NSPredicate(format: "date >= %@", today as NSDate)
-        if let mood = try? context.fetch(reqM) {
-            mood.forEach { context.delete($0) }
-        }
-        
-        let reqH: NSFetchRequest<HabitLog> = NSFetchRequest(entityName: "HabitLog")
-        reqH.predicate = NSPredicate(format: "date >= %@", today as NSDate)
-        if let habits = try? context.fetch(reqH) {
-            habits.forEach { $0.isDone = false }
-        }
-        
-        let reqMed: NSFetchRequest<MedicineLog> = NSFetchRequest(entityName: "MedicineLog")
-        if let meds = try? context.fetch(reqMed) {
-            meds.forEach { $0.isTaken = false }
-        }
-        
-        CoreDataManager.shared.saveContext()
-    }
+
 
     @objc private func fetchData() {
         dailyProgressCard.reloadData()
